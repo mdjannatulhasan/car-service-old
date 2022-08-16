@@ -1,0 +1,44 @@
+import { ChakraProvider, extendTheme } from '@chakra-ui/react'
+import '../styles/globals.css'
+import 'swiper/css';
+import 'swiper/css/navigation';
+import 'swiper/css/pagination';
+import 'swiper/css/scrollbar';
+
+function MyApp({ Component, pageProps }) {
+
+    const colors = {
+        brand: {
+            900: '#82310c',
+            800: '#a1390b',
+            700: '#cc4902',
+            600: '#ff6600',
+            500: '#ff7f0a',
+            400: '#ff9d32',
+            300: '#ffc26d',
+            200: '#ffdca5',
+            100: '#fff0d3',
+            50: '#fff8ec',
+        },
+    }
+
+    const theme = extendTheme({
+        colors,
+        sizes: {
+            container: {
+                '2xl': '1450px',
+            }
+        },
+        fonts: {
+            heading: `'DM Sans', sans-serif`,
+            body: `'DM Sans', sans-serif`,
+        },
+    })
+    return (
+        <ChakraProvider theme={theme}>
+            <Component {...pageProps} />
+        </ChakraProvider>
+    )
+}
+
+export default MyApp

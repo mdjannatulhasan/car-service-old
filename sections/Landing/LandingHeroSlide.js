@@ -1,0 +1,27 @@
+import { Grid, GridItem, Image, Text } from '@chakra-ui/react';
+import React from 'react';
+import LandingHeroTitle from '../../components/atoms/LandingHeroTitle';
+import PrimaryButton from '../../components/atoms/PrimaryButton';
+
+const LandingHeroSlide = ({ image, alt, title, text, buttonTitle, buttonUrl }) => {
+    return (
+        <>
+            <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={10} alignItems='center'>
+                <GridItem>
+                    <Image src={image} width='100%' alt={alt} />
+                </GridItem>
+                <GridItem pr={{ lg: '70px' }}>
+                    <LandingHeroTitle>
+                        {title}
+                    </LandingHeroTitle>
+                    <Text fontSize={18} pt={5} pb={10} color='#586a8d'>
+                        {text}
+                    </Text>
+                    <PrimaryButton url={buttonUrl}>{buttonTitle}</PrimaryButton>
+                </GridItem>
+            </Grid>
+        </>
+    );
+};
+
+export default LandingHeroSlide;

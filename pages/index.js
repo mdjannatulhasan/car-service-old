@@ -1,0 +1,51 @@
+import { Container } from '@chakra-ui/react'
+import Head from 'next/head'
+import { Autoplay, Pagination } from 'swiper'
+import { Swiper, SwiperSlide } from 'swiper/react'
+import FrontendHeader from '../sections/Common/FrontendHeader'
+import LandingHeroSlide from '../sections/Landing/LandingHeroSlide'
+import ServicesSlider from '../sections/Landing/ServicesSlider'
+import fixbilBaby from './../images/fixbil-baby.jpeg'
+
+export default function Home() {
+    return (
+        <>
+            <Head>
+                <title>Fixbil</title>
+            </Head>
+            <FrontendHeader />
+            <Container maxW='container.2xl' pb={20}>
+                <Swiper className='newSlider' modules={[Pagination, Autoplay]} spaceBetween={50} slidesPerView={1} pagination={{ clickable: true }} loop={true} speed={800} autoplay={{
+                    delay: 6000,
+                    disableOnInteraction: false
+                }}>
+                    <SwiperSlide>
+                        <LandingHeroSlide
+                            image={fixbilBaby?.src}
+                            title='Foretrukket Bilverksted i Bergen, Sotra, Askøy & Alver'
+                            text='Fixbil tilbyr verkstedstjenester til konkurransedyktige priser. Våre bilverksteder i Bergen og omegn utfører reperasjoner og service på alle bilmerker. Om du fremdeles har nybilgaranti på bilen din, så blir den ivaretatt hos oss.'
+                            buttonTitle='Bestil time'
+                        />
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <LandingHeroSlide
+                            image={fixbilBaby?.src}
+                            title='Foretrukket Bilverksted i Bergen, Sotra, Askøy & Alver'
+                            text='Fixbil tilbyr verkstedstjenester til konkurransedyktige priser. Våre bilverksteder i Bergen og omegn utfører reperasjoner og service på alle bilmerker. Om du fremdeles har nybilgaranti på bilen din, så blir den ivaretatt hos oss.'
+                            buttonTitle='Bestil time'
+                        />
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <LandingHeroSlide
+                            image={fixbilBaby?.src}
+                            title='Foretrukket Bilverksted i Bergen, Sotra, Askøy & Alver'
+                            text='Fixbil tilbyr verkstedstjenester til konkurransedyktige priser. Våre bilverksteder i Bergen og omegn utfører reperasjoner og service på alle bilmerker. Om du fremdeles har nybilgaranti på bilen din, så blir den ivaretatt hos oss.'
+                            buttonTitle='Bestil time'
+                        />
+                    </SwiperSlide>
+                </Swiper>
+            </Container>
+            <ServicesSlider></ServicesSlider>
+        </>
+    )
+}
