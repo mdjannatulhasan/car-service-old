@@ -1,0 +1,30 @@
+import { Box, Flex, Image, Text, VStack } from '@chakra-ui/react';
+import React from 'react';
+import PrimaryButton from '../../components/atoms/PrimaryButton';
+import SectionTitle from '../../components/atoms/SectionTitle';
+import loanBg from './../../images/cta-lines.svg'
+import loan from './../../images/loan.png'
+const LoanSection = () => {
+    return (
+        <Box as='section' bg='#FDF1E9' pt={5} pb={16}>
+            <Box maxW='1200px' mx='auto' position='relative' _after={{ content: '""', bg: '#333641', width: '105%', height: '84%', position: 'absolute', top: '50%', left: '50%', transform: 'translate(-50%,-50%)', zIndex: 0 }}>
+                <Flex align='center' justify='space-between' bg={`url(${loanBg.src}),linear-gradient(#5475E5,#5475E5)`} backgroundSize='auto 100%' position='relative' zIndex={2}>
+                    <Box pl={36}>
+                        <Text color='white' fontSize={22} fontWeight={500} pb={2}>
+                            Utsett faktura uten renter
+                        </Text>
+                        <VStack spacing={7} align='flex-start'>
+                            <SectionTitle color='white'>Søk om utsettelse i dag</SectionTitle>
+                            <PrimaryButton>Les Mer</PrimaryButton>
+                        </VStack>
+                    </Box>
+                    <Box>
+                        <Image src={loan.src} alt='Loan' height='370px'></Image>
+                    </Box>
+                </Flex>
+            </Box>
+        </Box>
+    );
+};
+
+export default LoanSection;

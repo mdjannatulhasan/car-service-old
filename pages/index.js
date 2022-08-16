@@ -4,6 +4,8 @@ import { Autoplay, Pagination } from 'swiper'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import FrontendHeader from '../sections/Common/FrontendHeader'
 import LandingHeroSlide from '../sections/Landing/LandingHeroSlide'
+import LandingIcons from '../sections/Landing/LandingIcons'
+import LoanSection from '../sections/Landing/LoanSection'
 import ServicesSlider from '../sections/Landing/ServicesSlider'
 import fixbilBaby from './../images/fixbil-baby.jpeg'
 
@@ -46,6 +48,8 @@ export default function Home() {
                 </Swiper>
             </Container>
             <ServicesSlider></ServicesSlider>
+            <LandingIcons />
+            <LoanSection />
         </>
     )
 }
