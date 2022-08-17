@@ -11,6 +11,7 @@ import SingleSlideAllService from '../../components/molecules/LandingPage/Single
 import TextBlock from '../../components/atoms/TextBlock';
 import ReviewSliderTitle from '../../components/atoms/ReviewSliderTitle';
 import { StarIcon } from '@heroicons/react/solid';
+import ReviewSlider from '../../components/molecules/LandingPage/ReviewSlider';
 
 const ReviewSection = () => {
     return (
@@ -28,27 +29,22 @@ const ReviewSection = () => {
                     speed={800}
                     navigation={true}>
                     <SwiperSlide>
-                        <Flex align='center' backgroundSize='auto 100%' position='relative' zIndex={2} bg='white' gap={10}>
-                            <Image src={reviewImg?.src} alt='' boxSize='400px'></Image>
-                            <Box px={10}>
-                                <VStack spacing={8} align='flex-start'>
-                                    <Box>
-                                        <ReviewSliderTitle>BRILE water filter carafe</ReviewSliderTitle>
-                                        <Text color='linkText.500' fontWeight={700}>$29.99</Text>
-                                    </Box>
-                                    <Divider />
-                                    <Flex>
-                                        <StarIcon width={30} color='#ff7f0a' />
-                                        <StarIcon width={30} color='#ff7f0a' />
-                                        <StarIcon width={30} color='#ff7f0a' />
-                                        <StarIcon width={30} color='#ff7f0a' />
-                                        <StarIcon width={30} color='#FDF1E9' />
-                                    </Flex>
-                                    <TextBlock pt='0'>“Great bottle, I had interdum at ante porta, eleifend feugiat nunc. In semper euismod mi a accumsan. Thank you, thank you so much! 👏💥”</TextBlock>
-                                </VStack>
-                                <Text fontWeight={700} mt={8}>Alice Kenowski, NYC</Text>
-                            </Box>
-                        </Flex>
+                        <ReviewSlider
+                            image={reviewImg}
+                            sliderTitle='BRILE water filter carafe'
+                            price='$29.99'
+                            text='“Great bottle, I had interdum at ante porta, eleifend feugiat nunc. In semper euismod mi a accumsan. Thank you, thank you so much! 👏💥”'
+                            nameWithAddress='Alice Kenowski, NYC'
+                        />
+                    </SwiperSlide>
+                    <SwiperSlide>
+                        <ReviewSlider
+                            image={reviewImg}
+                            sliderTitle='BRILE water filter carafe'
+                            price='$29.99'
+                            text='“Great bottle, I had interdum at ante porta, eleifend feugiat nunc. In semper euismod mi a accumsan. Thank you, thank you so much! 👏💥”'
+                            nameWithAddress='Alice Kenowski, NYC'
+                        />
                     </SwiperSlide>
                 </Swiper>
             </Box>
