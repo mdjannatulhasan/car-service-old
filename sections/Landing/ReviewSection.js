@@ -25,12 +25,12 @@ const ReviewSection = () => {
                     speed={800}
                     navigation={true}>
                     <SwiperSlide>
-                        <Flex align='center' backgroundSize='auto 100%' position='relative' zIndex={2} bg='blue.300' gap={10}>
+                        <Flex align='center' backgroundSize='auto 100%' position='relative' zIndex={2} bg='white' gap={10}>
                             <Image src={reviewImg?.src} alt='' boxSize='400px'></Image>
                             <Box>
-                                <SectionSubTitle color='white'>Utsett faktura uten renter</SectionSubTitle>
+                                <SectionSubTitle>Utsett faktura uten renter</SectionSubTitle>
                                 <VStack spacing={7} align='flex-start'>
-                                    <SectionTitle color='white'>Søk om utsettelse i dag</SectionTitle>
+                                    <SectionTitle>Søk om utsettelse i dag</SectionTitle>
                                     <PrimaryButton>Les Mer</PrimaryButton>
                                 </VStack>
                             </Box>
