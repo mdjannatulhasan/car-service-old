@@ -46,6 +46,15 @@ const ReviewSection = () => {
                             nameWithAddress='Alice Kenowski, NYC'
                         />
                     </SwiperSlide>
+                    <SwiperSlide>
+                        <ReviewSlider
+                            image={reviewImg}
+                            sliderTitle='BRILE water filter carafe'
+                            price='$29.99'
+                            text='“Great bottle, I had interdum at ante porta, eleifend feugiat nunc. In semper euismod mi a accumsan. Thank you, thank you so much! 👏💥”'
+                            nameWithAddress='Alice Kenowski, NYC'
+                        />
+                    </SwiperSlide>
                 </Swiper>
             </Box>
             <Box textAlign='center' mt={16}>
