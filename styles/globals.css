@@ -70,7 +70,8 @@
     z-index: 100;
     border-radius: 4px;
 }
-.allServiceSlider .swiper-button-prev::after, .allServiceSlider .swiper-button-next::after{
+.allServiceSlider .swiper-button-prev::after, .allServiceSlider .swiper-button-next::after,
+.reviewSlider .swiper-button-prev::after, .reviewSlider .swiper-button-next::after{
     font-size: 16px !important;
     font-weight: 700;
 }
@@ -81,4 +82,23 @@
 .allServiceSlider .swiper-button-next{
     left: unset;
     right: 50px;
+}
+.reviewSlider  .swiper-button-prev{
+    left: unset;
+    right: 100px;
+}
+.reviewSlider .swiper-button-next{
+    left: unset;
+    right: 50px;
+}
+.reviewSlider .swiper-button-prev, .reviewSlider .swiper-button-next {
+    top: unset;
+    bottom: 25px;
+    /* background-color: #ff6600; */
+    background-color: #5475E4;
+    color: white;
+    height: 40px;
+    width: 40px;
+    z-index: 100;
+    border-radius: 4px;
 }
