@@ -16,10 +16,14 @@ function MyApp({ Component, pageProps }) {
             500: '#ff7f0a',
             400: '#ff9d32',
             300: '#ffc26d',
-            200: '#ffdca5',
+            200: '#FDF1E9',
             100: '#fff0d3',
             50: '#fff8ec',
+            'btn': '#f59460'
         },
+        linkText: {
+            500: '#1c3fb7'
+        }
     }
 
     const theme = extendTheme({

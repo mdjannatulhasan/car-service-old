@@ -4,7 +4,7 @@ import React from 'react';
 
 const PrimaryButton = ({ url, children }) => {
     return (
-        <Link as={nextLink} href={url} bg='brand.500' px={8} py={3} fontSize={18} textTransform='uppercase' color='white' borderRadius={6} fontWeight={600} _hover={{ textDecoration: 'none' }}>
+        <Link as={nextLink} href={url} bg='brand.btn' px={8} py={5} fontSize={16} textTransform='uppercase' color='white' borderRadius={6} fontWeight={600} _hover={{ textDecoration: 'none', bg: 'brand.600' }}>
             {children}
         </Link>
     );

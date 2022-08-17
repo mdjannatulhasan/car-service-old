@@ -3,9 +3,12 @@ import Head from 'next/head'
 import { Autoplay, Pagination } from 'swiper'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import FrontendHeader from '../sections/Common/FrontendHeader'
+import AllServicesSlider from '../sections/Landing/AllServicesSlider'
+import BrandService from '../sections/Landing/BrandService'
 import LandingHeroSlide from '../sections/Landing/LandingHeroSlide'
 import LandingIcons from '../sections/Landing/LandingIcons'
 import LoanSection from '../sections/Landing/LoanSection'
+import ReviewSection from '../sections/Landing/ReviewSection'
 import ServicesSlider from '../sections/Landing/ServicesSlider'
 import fixbilBaby from './../images/fixbil-baby.jpeg'
 
@@ -50,6 +53,9 @@ export default function Home() {
             <ServicesSlider></ServicesSlider>
             <LandingIcons />
             <LoanSection />
+            <AllServicesSlider />
+            <BrandService />
+            <ReviewSection />
         </>
     )
 }
