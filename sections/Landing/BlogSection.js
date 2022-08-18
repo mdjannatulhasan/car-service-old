@@ -59,7 +59,7 @@ const BlogSection = () => {
                         </Grid>
                     </GridItem>
                 </Grid>
-                <Box>
+                <Box mt={{ base: 8, lg: 2 }}>
                     <PrimaryButton>Show More</PrimaryButton>
                 </Box>
             </Container>

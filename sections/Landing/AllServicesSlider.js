@@ -10,7 +10,7 @@ import PrimaryButton from '../../components/atoms/PrimaryButton';
 
 const AllServicesSlider = () => {
     return (
-        <Box as='section' py={16}>
+        <Box as='section' py={16} px={{ base: 5, lg: 0 }}>
             <Container maxW='container.xl' pb={8}>
                 <SectionTitle>Alle våre tjenester</SectionTitle>
                 <TextBlock>Les mer eller bestill en av våre tjnester</TextBlock>
@@ -19,14 +19,32 @@ const AllServicesSlider = () => {
                 <Swiper
                     className='allServiceSlider'
                     modules={[Pagination, Navigation]}
-                    slidesOffsetBefore={90}
                     spaceBetween={30}
                     slidesPerView={5}
                     speed={800}
                     navigation={true}
                     pagination={{
                         clickable: true,
-                    }}>
+                    }}
+                    breakpoints={{
+                        420: {
+                            slidesPerView: 1,
+                            spaceBetween: 20,
+                            slidesOffsetBefore: 0
+                        },
+                        780: {
+                            slidesPerView: 2,
+                            spaceBetween: 30,
+                            slidesOffsetBefore: 0
+                        },
+                        980: {
+                            slidesPerView: 3,
+                            spaceBetween: 40,
+                            slidesOffsetBefore: 90
+                        },
+                    }}
+                >
+
                     <SwiperSlide>
                         <SingleSlideAllService
                             percent='10%'

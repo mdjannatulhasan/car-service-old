@@ -83,6 +83,7 @@
     left: unset;
     right: 50px;
 }
+
 .reviewSlider  .swiper-button-prev{
     left: unset;
     right: 100px;
@@ -105,4 +106,16 @@
 
 .singleBlog .blogItemBody:hover .hoverableBorder, .singleBlog .imgWrapper:hover ~ div .hoverableBorder{
     border-color: #f59460;
+}
+
+@media only screen and (max-width: 767px){
+    .allServiceSlider .swiper-pagination .swiper-pagination-bullet {
+        width: 5%;
+    }
+    .reviewSlider .swiper-button-prev, .reviewSlider .swiper-button-next {
+        bottom: 25px;
+    }
+    .reviewSlider {
+        background-color: #ffffff !important;
+    }
 }
