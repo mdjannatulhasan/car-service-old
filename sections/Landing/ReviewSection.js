@@ -51,7 +51,7 @@ const ReviewSection = () => {
                             image={reviewImg}
                             sliderTitle='BRILE water filter carafe'
                             price='$29.99'
-                            text='“Great bottle, I had interdum at ante porta, eleifend feugiat nunc. In semper euismod mi a accumsan. Thank you, thank you so much! 👏💥”'
+                            text='“Great bottle, I had interdum at ante porta, eleifend feugiat nunc. In semper euismod mi a accumsan. Thank you, thank you so much! Thank you, thank you so much! 👏💥”'
                             nameWithAddress='Alice Kenowski, NYC'
                         />
                     </SwiperSlide>

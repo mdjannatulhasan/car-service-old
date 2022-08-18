@@ -4,7 +4,10 @@ import { Autoplay, Pagination } from 'swiper'
 import { Swiper, SwiperSlide } from 'swiper/react'
 import FrontendHeader from '../sections/Common/FrontendHeader'
 import AllServicesSlider from '../sections/Landing/AllServicesSlider'
+import BlogSection from '../sections/Landing/BlogSection'
 import BrandService from '../sections/Landing/BrandService'
+import FAQSection from '../sections/Landing/FAQSection'
+import FormSection from '../sections/Landing/FormSection'
 import LandingHeroSlide from '../sections/Landing/LandingHeroSlide'
 import LandingIcons from '../sections/Landing/LandingIcons'
 import LoanSection from '../sections/Landing/LoanSection'
@@ -56,6 +59,9 @@ export default function Home() {
             <AllServicesSlider />
             <BrandService />
             <ReviewSection />
+            <BlogSection />
+            <FormSection />
+            <FAQSection />
         </>
     )
 }

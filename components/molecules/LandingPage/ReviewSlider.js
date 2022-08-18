@@ -8,7 +8,7 @@ const ReviewSlider = ({ image, sliderTitle, price, text, nameWithAddress }) => {
     return (
         <Flex align='center' backgroundSize='auto 100%' position='relative' zIndex={2} bg='white' gap={10}>
             <Image src={image?.src} alt='' boxSize='400px'></Image>
-            <Box px={10}>
+            <Flex px={10} direction='column'>
                 <VStack spacing={8} align='flex-start'>
                     <Box>
                         <ReviewSliderTitle>{sliderTitle}</ReviewSliderTitle>
@@ -25,7 +25,7 @@ const ReviewSlider = ({ image, sliderTitle, price, text, nameWithAddress }) => {
                     <TextBlock pt='0'>{text}</TextBlock>
                 </VStack>
                 <Text fontWeight={700} mt={8}>{nameWithAddress}</Text>
-            </Box>
+            </Flex>
         </Flex>
     );
 };
