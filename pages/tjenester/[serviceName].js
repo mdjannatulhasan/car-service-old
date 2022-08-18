@@ -1,0 +1,65 @@
+import { Box, Container, Flex, Grid, GridItem, Image, Text, VStack } from '@chakra-ui/react'
+import Head from 'next/head'
+import { useRouter } from 'next/router'
+import HeroTitle from '../../components/atoms/HeroTitle'
+import TextBlock from '../../components/atoms/TextBlock'
+import ReviewStars from '../../components/molecules/LandingPage/ReviewStars'
+import FrontendFooter from '../../sections/Common/FrontendFooter'
+import FrontendHeader from '../../sections/Common/FrontendHeader'
+import LoanSection from '../../sections/Landing/LoanSection'
+import icon from './../../images/el-bil.png'
+import tesla from './../../images/tesla.jpeg'
+const Tjenester = () => {
+    const router = useRouter()
+    const { serviceName } = router.query
+
+    return (
+        <>
+            <Head>
+                <link rel="shortcut icon" href='./../favicon.svg' />
+                <title>{serviceName}</title>
+            </Head>
+            <FrontendHeader />
+            <Box as='section' py={6}>
+                <Container maxW='container.xl'>
+                    <Grid templateColumns={{ lg: 'repeat(8, 1fr)' }} gap={10}>
+                        <GridItem>
+                            <Flex direction={{ base: 'row', lg: 'column' }} maxW={100}>
+                                <Image alt='' src={icon?.src}></Image>
+                                <Image alt='' src={icon?.src}></Image>
+                                <Image alt='' src={icon?.src}></Image>
+                                <Image alt='' src={icon?.src}></Image>
+                            </Flex>
+                        </GridItem>
+                        <GridItem colSpan={{ lg: 7 }}>
+                            <Grid templateColumns={{ lg: 'repeat(7, 1fr)' }} gap={10}>
+                                <GridItem colSpan={{ lg: 3 }}>
+                                    <Image alt='' src={tesla?.src} minHeight={{ lg: '550px' }} objectFit='cover'></Image>
+                                </GridItem>
+                                <GridItem colSpan={{ lg: 4 }}>
+                                    <VStack align='flex-start' spacing={5}>
+                                        <Text color='sectionText.500'>{serviceName}</Text>
+                                        <HeroTitle>Service</HeroTitle>
+                                        <ReviewStars />
+                                        <Flex gap={2}>
+                                            <Text color='linkText.400' fontWeight={700} fontSize={24}>$29.99</Text><Text pt='8px' textDecoration='line-through' color='blackAlpha.600' fontWeight={500}>$99.99</Text>
+                                        </Flex>
+                                        <TextBlock pt='0'>Service består av jevnlig vedlikehold og undersøkelse av bilen for å sørge for optimal ytelse og trafikksikkerhet. Dette blir gjort i samsvar med bilens servicehefte med kontrollpunkter som er spesifikke for bilmerket og modell.
+
+                                            Bilservice anbefales gjerne en gang i året, men er også litt avhengig av ofte og hvor mye du bruker bilen . Det finnes to typer serviceintervaller, tidsintervall og kilometer intervall.
+
+                                            Bilservice en gang i året pleier å holde for de fleste, dersom du ikke kjører unormalt langt. For yrkesbiler kan det ofte være behov for service to ganger i året. De fleste moderne biler har en servicelampe som tennes automatisk når det er på tide med service. Denne funksjonen tar hensyn til både kilometerstand og tidsrom.</TextBlock>
+                                    </VStack>
+                                </GridItem>
+                            </Grid>
+                        </GridItem>
+                    </Grid>
+                </Container>
+            </Box>
+            <LoanSection pt={16} />
+            <FrontendFooter />
+        </>
+    )
+}
+
+export default Tjenester

@@ -4,7 +4,6 @@ import 'swiper/css';
 import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import 'swiper/css/scrollbar';
-
 function MyApp({ Component, pageProps }) {
 
     const colors = {
@@ -24,6 +23,9 @@ function MyApp({ Component, pageProps }) {
         linkText: {
             500: '#1c3fb7',
             400: '#5475e5'
+        },
+        sectionText: {
+            500: '#586a8d'
         }
     }
 

@@ -4,7 +4,7 @@ import TextBlock from '../../atoms/TextBlock';
 
 const FAQSinngleItem = ({ query, answer }) => {
     return (
-        <AccordionItem borderLeft='2px solid' borderLeftColor='linkText.400' borderTopColor='transparent' borderBottomColor='transparent' pl={{ lg: '30px' }} mb={6}>
+        <AccordionItem borderLeft='2px solid' borderTop='none' borderBottom='none' borderLeftColor='linkText.400' pl={{ lg: '30px' }} mb={6}>
             {({ isExpanded }) => (<>
                 <Box>
                     <AccordionButton>

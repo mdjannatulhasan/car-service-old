@@ -1,6 +1,6 @@
 import { Grid, GridItem, Image, Text } from '@chakra-ui/react';
 import React from 'react';
-import LandingHeroTitle from '../../components/atoms/LandingHeroTitle';
+import HeroTitle from '../../components/atoms/HeroTitle';
 import PrimaryButton from '../../components/atoms/PrimaryButton';
 
 const LandingHeroSlide = ({ image, alt, title, text, buttonTitle, buttonUrl }) => {
@@ -11,9 +11,9 @@ const LandingHeroSlide = ({ image, alt, title, text, buttonTitle, buttonUrl }) =
                     <Image src={image} width='100%' alt={alt} />
                 </GridItem>
                 <GridItem pr={{ lg: '70px' }} pb={{ base: '20px', lg: '0' }}>
-                    <LandingHeroTitle>
+                    <HeroTitle>
                         {title}
-                    </LandingHeroTitle>
+                    </HeroTitle>
                     <Text fontSize={18} pt={5} pb={10} color='#586a8d'>
                         {text}
                     </Text>

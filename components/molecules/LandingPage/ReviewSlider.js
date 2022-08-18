@@ -3,6 +3,7 @@ import { Box, Divider, Flex, Image, Text, VStack } from '@chakra-ui/react';
 import React from 'react';
 import ReviewSliderTitle from '../../atoms/ReviewSliderTitle';
 import TextBlock from '../../atoms/TextBlock';
+import ReviewStars from './ReviewStars';
 
 const ReviewSlider = ({ image, sliderTitle, price, text, nameWithAddress }) => {
     return (
@@ -15,13 +16,7 @@ const ReviewSlider = ({ image, sliderTitle, price, text, nameWithAddress }) => {
                         <Text color='linkText.500' fontWeight={700}>{price}</Text>
                     </Box>
                     <Divider />
-                    <Flex>
-                        <StarIcon width={30} color='#ff7f0a' />
-                        <StarIcon width={30} color='#ff7f0a' />
-                        <StarIcon width={30} color='#ff7f0a' />
-                        <StarIcon width={30} color='#ff7f0a' />
-                        <StarIcon width={30} color='#FDF1E9' />
-                    </Flex>
+                    <ReviewStars />
                     <TextBlock pt='0'>{text}</TextBlock>
                 </VStack>
                 <Text fontWeight={700} mt={8}>{nameWithAddress}</Text>
