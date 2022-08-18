@@ -27,6 +27,11 @@ const AllServicesSlider = () => {
                         clickable: true,
                     }}
                     breakpoints={{
+                        0: {
+                            slidesPerView: 2,
+                            spaceBetween: 20,
+                            slidesOffsetBefore: 0
+                        },
                         420: {
                             slidesPerView: 2,
                             spaceBetween: 20,
