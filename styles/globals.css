@@ -75,14 +75,7 @@
     font-size: 16px !important;
     font-weight: 700;
 }
-.allServiceSlider .swiper-button-prev{
-    left: unset;
-    right: 100px;
-}
-.allServiceSlider .swiper-button-next{
-    left: unset;
-    right: 50px;
-}
+
 
 .reviewSlider  .swiper-button-prev{
     left: unset;
@@ -117,5 +110,16 @@
     }
     .reviewSlider {
         background-color: #ffffff !important;
+    }
+    .allServiceSlider .swiper-pagination {
+        margin-left: 0px;
+    }
+    .allServiceSlider .swiper-button-prev{
+        left: unset;
+        right: 50px;
+    }
+    .allServiceSlider .swiper-button-next{
+        left: unset;
+        right: 0px;
     }
 }
