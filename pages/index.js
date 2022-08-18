@@ -2,6 +2,7 @@ import { Container } from '@chakra-ui/react'
 import Head from 'next/head'
 import { Autoplay, Pagination } from 'swiper'
 import { Swiper, SwiperSlide } from 'swiper/react'
+import FrontendFooter from '../sections/Common/FrontendFooter'
 import FrontendHeader from '../sections/Common/FrontendHeader'
 import AllServicesSlider from '../sections/Landing/AllServicesSlider'
 import BlogSection from '../sections/Landing/BlogSection'
@@ -62,6 +63,7 @@ export default function Home() {
             <BlogSection />
             <FormSection />
             <FAQSection />
+            <FrontendFooter />
         </>
     )
 }

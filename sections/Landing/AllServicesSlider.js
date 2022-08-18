@@ -28,17 +28,17 @@ const AllServicesSlider = () => {
                     }}
                     breakpoints={{
                         420: {
-                            slidesPerView: 1,
+                            slidesPerView: 2,
                             spaceBetween: 20,
                             slidesOffsetBefore: 0
                         },
                         780: {
-                            slidesPerView: 2,
+                            slidesPerView: 3,
                             spaceBetween: 30,
                             slidesOffsetBefore: 0
                         },
                         980: {
-                            slidesPerView: 3,
+                            slidesPerView: 5,
                             spaceBetween: 40,
                             slidesOffsetBefore: 90
                         },
