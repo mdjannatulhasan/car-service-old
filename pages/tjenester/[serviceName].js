@@ -21,7 +21,7 @@ const Tjenester = () => {
         useNumberInput({
             step: 1,
             defaultValue: 19,
-            min: 10,
+            min: 5,
             max: 60,
         })
 
