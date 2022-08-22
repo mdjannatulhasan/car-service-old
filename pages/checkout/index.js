@@ -29,6 +29,12 @@ const index = () => {
                                 method="POST"
                                 columns={2}
                                 fields={{
+                                    licensePlate: {
+                                        colSpan: 2,
+                                        label: "Skiltnummer på bilen",
+                                        type: "text",
+                                        validate: yup.string().email().required(),
+                                    },
                                     firstName: {
                                         label: "First Name",
                                         type: "text",
