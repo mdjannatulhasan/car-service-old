@@ -1,0 +1,93 @@
+import { Box, Container, Divider, Flex, Grid, GridItem, Heading, HStack, Image, Input, Select, Text, VStack } from '@chakra-ui/react';
+import Head from 'next/head';
+import React from 'react';
+import PrimaryButton from '../../components/atoms/PrimaryButton';
+import SectionTitle from '../../components/atoms/SectionTitle';
+import NumberInputs from '../../components/molecules/ServicePage/NumberInputs';
+import FrontendFooter from '../../sections/Common/FrontendFooter';
+import FrontendHeader from '../../sections/Common/FrontendHeader';
+
+const index = () => {
+    return (
+        <>
+            <Head>
+                <link rel="shortcut icon" href='./../favicon.svg' />
+                <title>Cart - Fixbil</title>
+            </Head>
+            <FrontendHeader />
+            <Box as='section' bg='brand.200' py={16}>
+                <Container maxW='container.xl' bg='white' px={{ base: 5, lg: 20 }} py={{ base: 8, lg: 12 }}>
+                    <SectionTitle>Your Services</SectionTitle>
+                    <Grid templateColumns={{ lg: 'repeat(3,1fr)' }} mt={8} gap={10}>
+                        <GridItem colSpan={{ lg: 2 }}>
+                            <Grid templateColumns={{ lg: 'repeat(9,1fr)' }} alignItems='center' mb={6} borderBottom='1px solid' borderBottomColor='gray.300'>
+                                <GridItem colSpan={6}>
+                                    <Text fontWeight={700} color='sectionText.500' pb={2}>Description</Text>
+                                </GridItem>
+                                <GridItem colSpan={3}>
+                                    <Text fontWeight={700} color='sectionText.500' pb={2}>Quantity</Text>
+                                </GridItem>
+                            </Grid>
+                            <Grid templateColumns={{ lg: 'repeat(9,1fr)' }} alignItems='center' mb={6} gap={4}>
+                                <GridItem colSpan={6}>
+                                    <HStack spacing={5}>
+                                        <Box bg='brand.200' maxW='130px'>
+                                            <Image src='https://shuffle.dev/yofte-assets/images/waterbottle.png' alt=''></Image>
+                                        </Box>
+                                        <Box>
+                                            <Heading fontSize={22}>BRILE water filter carafe</Heading>
+                                            <Text color='sectionText.500' my={2} fontSize={17}>Maecenas 0.7 commodo sit</Text>
+                                        </Box>
+                                    </HStack>
+                                </GridItem>
+                                <GridItem colSpan={3}>
+                                    <Box maxW='150px'>
+                                        <NumberInputs step={1} defaultValue={5} min={2} max={20} />
+                                    </Box>
+                                </GridItem>
+                            </Grid>
+                            <Grid templateColumns={{ lg: 'repeat(9,1fr)' }} alignItems='center' gap={4}>
+                                <GridItem colSpan={6}>
+                                    <HStack spacing={5}>
+                                        <Box bg='brand.200' maxW='130px'>
+                                            <Image src='https://shuffle.dev/yofte-assets/images/basketball.png' alt=''></Image>
+                                        </Box>
+                                        <Box>
+                                            <Heading fontSize={22}>BRILE water filter carafe</Heading>
+                                            <Text color='sectionText.500' my={2} fontSize={17}>Maecenas 0.7 commodo sit</Text>
+                                        </Box>
+                                    </HStack>
+                                </GridItem>
+                                <GridItem colSpan={3}>
+                                    <Box maxW='150px'>
+                                        <NumberInputs step={1} defaultValue={5} min={2} max={20} />
+                                    </Box>
+                                </GridItem>
+                            </Grid>
+                            <Divider borderColor='gray.400' my={6}></Divider>
+                            <Flex align='center'>
+                                <Text minW='180px' fontWeight={500}>Apply Promo Code:</Text>
+                                <Input height={{ base: '48px', lg: '64px' }} fontSize={24} mr={3}></Input>
+                                <PrimaryButton>Apply</PrimaryButton>
+                            </Flex>
+                        </GridItem>
+                        <GridItem bg='linkText.400' p={8}>
+                            <Flex justify='center' direction='column' height='100%'>
+                                <Heading color='white' fontSize='30'>Select Workshop </Heading>
+                                <Select my={8} placeholder='Select option' borderColor='gray.200' _focusVisible={{ outline: 'none', borderColor: 'gray.200' }} color='white' opacity={.5}>
+                                    <option value='option1'>Option 1</option>
+                                    <option value='option2'>Option 2</option>
+                                    <option value='option3'>Option 3</option>
+                                </Select>
+                                <PrimaryButton display='block'>Go to checkout</PrimaryButton>
+                            </Flex>
+                        </GridItem>
+                    </Grid>
+                </Container>
+            </Box>
+            <FrontendFooter />
+        </>
+    );
+};
+
+export default index;
