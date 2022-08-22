@@ -2,7 +2,7 @@ import { AccordionButton, AccordionIcon, AccordionItem, AccordionPanel, Box } fr
 import React from 'react';
 import TextBlock from '../../atoms/TextBlock';
 
-const FAQSinngleItem = ({ query, answer }) => {
+const FAQSinngleItemUnderLined = ({ query, answer }) => {
     return (
         <AccordionItem borderLeft='2px solid' borderTop='none' borderBottom='none' borderLeftColor='linkText.400' pl={{ lg: '30px' }} mb={6}>
             {({ isExpanded }) => (<>
@@ -22,4 +22,4 @@ const FAQSinngleItem = ({ query, answer }) => {
     );
 };
 
-export default FAQSinngleItem;
+export default FAQSinngleItemUnderLined;
