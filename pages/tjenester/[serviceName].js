@@ -52,6 +52,12 @@ const Tjenester = () => {
                             <Grid templateColumns={{ lg: 'repeat(7, 1fr)' }} gap={10}>
                                 <GridItem colSpan={{ lg: 3 }}>
                                     <Image alt='' src={tesla?.src} minHeight={{ lg: '550px' }} objectFit='cover'></Image>
+                                    <Flex mt={3} gap={2} align='center'>
+                                        <Text color='sectionText.600' fontWeight={700}>SHARE</Text>
+                                        <i className='fa fa-facebook'></i>
+                                        <i className='fa fa-instagram'></i>
+                                        <i className='fa fa-youtube'></i>
+                                    </Flex>
                                 </GridItem>
                                 <GridItem colSpan={{ lg: 4 }}>
                                     <VStack align='flex-start' spacing={5}>
