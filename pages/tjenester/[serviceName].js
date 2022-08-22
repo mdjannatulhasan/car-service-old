@@ -2,6 +2,7 @@ import { Accordion, Box, Button, Container, Divider, Flex, Grid, GridItem, HStac
 import { HeartIcon } from '@heroicons/react/outline'
 import Head from 'next/head'
 import { useRouter } from 'next/router'
+import Script from 'next/script'
 import HeroTitle from '../../components/atoms/HeroTitle'
 import OutlineButton from '../../components/atoms/OutlineButton'
 import PrimaryButton from '../../components/atoms/PrimaryButton'
@@ -126,6 +127,8 @@ const Tjenester = () => {
             </Box>
             <LoanSection pt={16} />
             <FrontendFooter />
+
+            <Script src='https://kit.fontawesome.com/5cbfd0d562.js' />
         </>
     )
 }

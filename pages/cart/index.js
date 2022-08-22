@@ -1,5 +1,6 @@
 import { Box, Container, Divider, Flex, Grid, GridItem, Heading, HStack, Image, Input, Select, Text, VStack } from '@chakra-ui/react';
 import Head from 'next/head';
+import Script from 'next/script';
 import React from 'react';
 import PrimaryButton from '../../components/atoms/PrimaryButton';
 import SectionTitle from '../../components/atoms/SectionTitle';
@@ -14,6 +15,7 @@ const index = () => {
                 <link rel="shortcut icon" href='./../favicon.svg' />
                 <title>Cart - Fixbil</title>
             </Head>
+            <Script src='https://kit.fontawesome.com/5cbfd0d562.js' />
             <FrontendHeader />
             <Box as='section' bg='brand.200' py={16}>
                 <Container maxW='container.xl' bg='white' px={{ base: 5, lg: 20 }} py={{ base: 8, lg: 12 }}>
