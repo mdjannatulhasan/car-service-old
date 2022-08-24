@@ -20,7 +20,7 @@ const ContactFormSection = () => {
                                         See what this extension tool looks like
                                     </SectionTitle>
                                 </Box>
-                                <Grid templateColumns={{ lg: 'repeat(2,1fr)' }} gap={0} mt={16} color='sectionText.700'>
+                                <Grid templateColumns={{ lg: 'repeat(2,1fr)' }} gap={{ base: 8, lg: 0 }} mt={16} color='sectionText.700'>
                                     <GridItem>
                                         <IconWithBgColor bgColor='brand.100' icon={< MapIcon width='25px' />}></IconWithBgColor>
                                         <Text mt={2} fontWeight={700} fontSize={18}>Address</Text>
