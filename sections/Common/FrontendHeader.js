@@ -1,4 +1,4 @@
-import { Box, Button, Container, HStack, IconButton, Image, Menu, MenuButton, MenuItem, MenuList } from '@chakra-ui/react';
+import { Box, Button, Container, HStack, IconButton, Image, Link, Menu, MenuButton, MenuItem, MenuList } from '@chakra-ui/react';
 import { MenuAlt1Icon } from '@heroicons/react/solid'
 import React from 'react';
 import fixbilLogo from './../../images/logo.png'
@@ -17,7 +17,7 @@ const FrontendHeader = () => {
                         <MenuItem>Attend a Workshop</MenuItem>
                     </MenuList>
                 </Menu>
-                <Image src={fixbilLogo?.src} alt='Fixbil Logo'></Image>
+                <Link href='/'><Image src={fixbilLogo?.src} alt='Fixbil Logo'></Image></Link>
             </HStack>
         </Container>
     );

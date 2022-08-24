@@ -76,12 +76,14 @@
     font-weight: 700;
 }
 
-
-.reviewSlider  .swiper-button-prev{
+.allServiceSlider .swiper-pagination {
+    margin-left: 90px;
+}
+.reviewSlider  .swiper-button-prev, .allServiceSlider .swiper-button-prev{
     left: unset;
     right: 100px;
 }
-.reviewSlider .swiper-button-next{
+.reviewSlider .swiper-button-next, .allServiceSlider .swiper-button-next{
     left: unset;
     right: 50px;
 }

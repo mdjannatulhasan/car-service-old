@@ -13,7 +13,7 @@ import LandingHeroSlide from '../sections/Landing/LandingHeroSlide'
 import LandingIcons from '../sections/Landing/LandingIcons'
 import LoanSection from '../sections/Landing/LoanSection'
 import ReviewSection from '../sections/Landing/ReviewSection'
-import ServicesSlider from '../sections/Landing/ServicesSlider'
+import WorkshopSlider from '../sections/Landing/WorkshopSlider'
 import fixbilBaby from './../images/fixbil-baby.jpeg'
 
 export default function Home() {
@@ -54,7 +54,7 @@ export default function Home() {
                     </SwiperSlide>
                 </Swiper>
             </Container>
-            <ServicesSlider></ServicesSlider>
+            <WorkshopSlider></WorkshopSlider>
             <LandingIcons />
             <LoanSection />
             <AllServicesSlider />
