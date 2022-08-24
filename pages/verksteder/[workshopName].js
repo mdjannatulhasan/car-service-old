@@ -17,6 +17,7 @@ import AllServicesSlider from '../../sections/Landing/AllServicesSlider'
 import FormSection from '../../sections/Landing/FormSection'
 import LoanSection from '../../sections/Landing/LoanSection'
 import WorkshopSlider from '../../sections/Landing/WorkshopSlider'
+import ContactFormSection from '../../sections/verksteder/ContactFormSection'
 import icon from './../../images/el-bil.png'
 import tesla from './../../images/tesla.jpeg'
 const Verksteder = () => {
@@ -106,7 +107,10 @@ const Verksteder = () => {
                     </TextBlock>
                 </Container>
             </Box>
-            <FormSection pt={16} pb={5} />
+            <ContactFormSection />
+            <Box mt='-150px'>
+                {<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1976.16246437892!2d5.346915015996798!3d60.31037528201281!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x463cf9c0cc9e2a65%3A0x176e72e8689e8518!2sFanavegen%2015%2C%205221%20Nesttun%2C%20Norway!5e0!3m2!1sen!2sbd!4v1661342206646!5m2!1sen!2sbd" style={{ width: "100%", height: "450px", loading: "lazy", referrerpolicy: "no-referrer-when-downgrade" }}></iframe>}
+            </Box>
             <WorkshopSlider secTitle='Other Workshops' pb={16} />
             <FrontendFooter />
 

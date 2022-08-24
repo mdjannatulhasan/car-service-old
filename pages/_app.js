@@ -26,7 +26,8 @@ function MyApp({ Component, pageProps }) {
         },
         sectionText: {
             500: '#586a8d',
-            600: '#909ebb'
+            600: '#909ebb',
+            700: '#324770',
         }
     }
 

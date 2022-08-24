@@ -14,6 +14,7 @@ import {
     RadioGroup,
     Spinner,
     Stack,
+    Textarea,
     useToast,
 } from "@chakra-ui/react"
 
@@ -75,7 +76,6 @@ export const Form = ({ api, method, fields, success, button, columns = 1 }) => {
             <Grid templateColumns={`repeat(${columns}, 1fr)`} gap={4}>
                 {Object.entries(fields).map(([key, field]) => {
                     if (field.type == 'radio') {
-                        console.log(field)
                         return (
                             <GridItem key={key} colSpan={field.colSpan || 1}>
                                 <FormControl isInvalid={formik.touched[key] && formik.errors[key]}>
@@ -87,6 +87,21 @@ export const Form = ({ api, method, fields, success, button, columns = 1 }) => {
                                             )}
                                         </Stack>
                                     </RadioGroup>
+                                </FormControl>
+                            </GridItem>
+                        )
+                    } else if (field.type == 'textarea') {
+                        return (
+                            <GridItem key={key} colSpan={field.colSpan || 1}>
+                                <FormControl isInvalid={formik.touched[key] && formik.errors[key]}>
+                                    <FormLabel color='sectionText.500'>{field.label}</FormLabel>
+                                    <Textarea
+                                        value={value}
+                                        // onChange={handleInputChange}
+                                        placeholder={field.placeholder}
+                                        size='sm'
+                                        borderRadius={6}
+                                    />
                                 </FormControl>
                             </GridItem>
                         )
