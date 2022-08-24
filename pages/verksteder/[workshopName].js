@@ -11,6 +11,7 @@ import SectionTitle from '../../components/atoms/SectionTitle'
 import TextBlock from '../../components/atoms/TextBlock'
 import FAQSingleItemUnderLined from '../../components/molecules/LandingPage/FAQSingleItemUnderLined'
 import ReviewStars from '../../components/molecules/LandingPage/ReviewStars'
+import Breadcrumbs from '../../components/molecules/verksteder/Breadcrumbs'
 import FrontendFooter from '../../sections/Common/FrontendFooter'
 import FrontendHeader from '../../sections/Common/FrontendHeader'
 import AllServicesSlider from '../../sections/Landing/AllServicesSlider'
@@ -47,7 +48,7 @@ const Verksteder = () => {
             <Box as='section' pt={12} pb={12} bg='brand.200'>
                 <Container maxW='container.xl'>
                     <HeroTitle>Fixbil Arna</HeroTitle>
-                    <Flex color='sectionText.500' mt={3} gap={1}><Link href='/'>Hjem</Link>/<Link href='/verksteder'>Verksteder</Link>/<Text>{workshopName}</Text></Flex>
+                    <Breadcrumbs middlePart='Verksteder' middlePartUrl='/verksteder' workshopName={workshopName} />
                 </Container>
             </Box>
             <Box as='section' py={16}>

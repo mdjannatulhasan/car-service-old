@@ -5,6 +5,7 @@ import IconWithBgColor from '../../components/atoms/IconWithBgColor';
 import SectionSubTitle from '../../components/atoms/SectionSubTitle';
 import SectionTitle from '../../components/atoms/SectionTitle';
 import ContactForm from '../../components/molecules/verksteder/ContactForm';
+import IconBlock from '../../components/molecules/verksteder/IconBlock';
 
 const ContactFormSection = () => {
     return (
@@ -22,16 +23,16 @@ const ContactFormSection = () => {
                                 </Box>
                                 <Grid templateColumns={{ lg: 'repeat(2,1fr)' }} gap={{ base: 8, lg: 0 }} mt={16} color='sectionText.700'>
                                     <GridItem>
-                                        <IconWithBgColor bgColor='brand.100' icon={< MapIcon width='25px' />}></IconWithBgColor>
-                                        <Text mt={2} fontWeight={700} fontSize={18}>Address</Text>
-                                        <Text mt={1}>1686, Geraldine Lane</Text>
-                                        <Text mt={1}>New York, NY 10013</Text>
+                                        <IconBlock icon={< MapIcon width='25px' />} title='Address'>
+                                            <Text mt={1}>1686, Geraldine Lane</Text>
+                                            <Text mt={1}>New York, NY 10013</Text>
+                                        </IconBlock>
                                     </GridItem>
                                     <GridItem>
-                                        <IconWithBgColor bgColor='brand.100' icon={< PhoneIcon width='25px' />}></IconWithBgColor>
-                                        <Text mt={2} fontWeight={700} fontSize={18}>Contact Info</Text>
-                                        <Text mt={1}>hello@wireframes.org</Text>
-                                        <Text mt={1}>+7-843-672-431</Text>
+                                        <IconBlock icon={< PhoneIcon width='25px' />} title='Contact us'>
+                                            <Text mt={1}>hello@wireframes.org</Text>
+                                            <Text mt={1}>+7-843-672-431</Text>
+                                        </IconBlock>
                                     </GridItem>
                                 </Grid>
                             </Flex>
