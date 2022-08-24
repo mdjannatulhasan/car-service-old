@@ -16,7 +16,7 @@ const ContactFormSection = () => {
                             <Flex direction='column' justify='space-between' height='100%'>
                                 <Box>
                                     <SectionSubTitle text='FEEL FREE TO' coloredText='CONTACT US' fontSize={16} />
-                                    <SectionTitle baseFont={20} fontLg={36}>
+                                    <SectionTitle baseFont={30} fontLg={36}>
                                         See what this extension tool looks like
                                     </SectionTitle>
                                 </Box>
