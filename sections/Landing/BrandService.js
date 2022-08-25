@@ -10,7 +10,7 @@ const BrandService = () => {
         <Box as='section' px={{ base: 5, lg: 0 }}>
             <Container maxW='container.xl' px={0}>
                 <Grid templateColumns={{ lg: 'repeat(12,1fr)' }} gap={10} alignItems='center'>
-                    <GridItem colSpan={5} pl={{ lg: '90px' }}>
+                    <GridItem colSpan={5}>
                         <SectionSubTitle>Service på alle merker</SectionSubTitle>
                         <SectionTitle>Vi tilbyr service på alle merker</SectionTitle>
                         <Box mt={20}>
