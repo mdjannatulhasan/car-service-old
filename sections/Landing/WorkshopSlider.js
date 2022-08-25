@@ -1,6 +1,6 @@
 import { Box, Container, Flex, Text } from '@chakra-ui/react';
 import React from 'react';
-import { Autoplay, Pagination } from 'swiper';
+import { Autoplay, Navigation, Pagination } from 'swiper';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import SectionTitle from '../../components/atoms/SectionTitle';
 import SingleWorkshopSlider from '../../components/molecules/LandingPage/SingleWorkshopSlider';
@@ -13,12 +13,12 @@ const WorkshopSlider = ({ secTitle, pt, pb }) => {
                 </Box>}
                 <Swiper
                     className='newSlider1'
-                    slidesOffsetBefore={90}
-                    slidesOffsetAfter={90}
-                    modules={[Pagination, Autoplay]}
+                    modules={[Pagination, Navigation, Autoplay]}
                     spaceBetween={30}
                     slidesPerView={"auto"}
-                    speed={800}>
+                    speed={800}
+                    navigation={true}
+                >
                     <SwiperSlide>
                         <SingleWorkshopSlider
                             svg={<svg width="31" height="31" viewBox="0 0 31 31" fill="none" xmlns="http://www.w3.org/2000/svg" data-config-id="auto-svg-8-3">

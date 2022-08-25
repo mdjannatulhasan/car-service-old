@@ -4,11 +4,14 @@ import { Navigation, Pagination } from 'swiper';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import SectionTitle from '../../components/atoms/SectionTitle';
 import TextBlock from '../../components/atoms/TextBlock';
-import elBil from './../../images/el-bil.png';
 import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService';
 import PrimaryButton from '../../components/atoms/PrimaryButton';
-
+import elBil from './../../images/services/elbil.svg'
 const AllServicesSlider = () => {
+
+    const services = [
+        { imageIcon: elBil, Name: 'El-Bil', url: '/tjenester/el-bil' }
+    ]
     return (
         <Box as='section' py={16} px={{ base: 5, lg: 0 }}>
             <Container maxW='container.xl' pb={8}>
@@ -30,22 +33,18 @@ const AllServicesSlider = () => {
                             0: {
                                 slidesPerView: 1,
                                 spaceBetween: 20,
-                                slidesOffsetBefore: 0
                             },
                             420: {
                                 slidesPerView: 2,
                                 spaceBetween: 20,
-                                slidesOffsetBefore: 0
                             },
                             780: {
                                 slidesPerView: 3,
                                 spaceBetween: 30,
-                                slidesOffsetBefore: 0
                             },
                             980: {
                                 slidesPerView: 4,
                                 spaceBetween: 40,
-                                slidesOffsetBefore: 90
                             },
                         }}
                     >
@@ -107,7 +106,7 @@ const AllServicesSlider = () => {
                         </SwiperSlide>
                     </Swiper>
                 </Box>
-                <Box pl={{ lg: '90px' }} mt={10}>
+                <Box mt={10}>
                     <PrimaryButton>All Products</PrimaryButton>
                 </Box>
             </Container>

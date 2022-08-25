@@ -1,14 +1,15 @@
-import { Box, Container, Divider, Flex, Grid, GridItem, Heading, HStack, Image, Input, Select, Text, VStack } from '@chakra-ui/react';
+import { Box, Container, Flex, Grid, GridItem, Text, VStack } from '@chakra-ui/react';
 import Head from 'next/head';
 import Script from 'next/script';
 import React from 'react';
 import PrimaryButton from '../../components/atoms/PrimaryButton';
 import SectionTitle from '../../components/atoms/SectionTitle';
-import NumberInputs from '../../components/molecules/ServicePage/NumberInputs';
 import { Form } from '../../sections/Common/Form';
 import FrontendFooter from '../../sections/Common/FrontendFooter';
 import FrontendHeader from '../../sections/Common/FrontendHeader';
 import * as yup from 'yup'
+import OrderSummaryHeader from '../../components/atoms/OrderSummaryHeader';
+import OrderSummaryBoxHeading from '../../components/atoms/OrderSummaryBoxHeading';
 
 const index = () => {
     return (
@@ -71,9 +72,9 @@ const index = () => {
                                         label: "Payment Method",
                                         type: "radio",
                                         radioValues: [
-                                            { value: 1, label: 'Credit Card' },
-                                            { value: 2, label: 'Debit Card' },
-                                            { value: 3, label: 'Paypal' },
+                                            { value: '1', label: 'Credit Card' },
+                                            { value: '2', label: 'Debit Card' },
+                                            { value: '3', label: 'Paypal' },
                                         ],
                                     },
                                 }}
@@ -87,17 +88,17 @@ const index = () => {
                                 }}
                             />
                         </GridItem>
-                        <GridItem bg='linkText.400' p={8}>
+                        <GridItem bg='linkText.400' p={8} color='white'>
                             <Flex justify='center' direction='column' height='100%'>
-                                <Heading color='white' fontSize='30' mb={4}>Order Summery </Heading>
+                                <OrderSummaryHeader mb={4}>Order Summery </OrderSummaryHeader>
                                 <Box opacity={.8}>
-                                    <Heading fontSize={20} color='white' fontWeight={500}>Services Choose:</Heading>
-                                    <VStack align='flex-start' spacing={2} mt={2} mb={4} pl={6}>
-                                        <Heading fontSize={16} color='white' fontWeight={500}>1. BRILE water filter carafe</Heading>
-                                        <Heading fontSize={16} color='white' fontWeight={500}>2. BRILE water filter carafe</Heading>
+                                    <OrderSummaryBoxHeading>Services Choose:</OrderSummaryBoxHeading>
+                                    <VStack align='flex-start' spacing={2} mt={2} mb={4} pl={6} fontWeight={500}>
+                                        <Text>1. BRILE water filter carafe</Text>
+                                        <Text>2. BRILE water filter carafe</Text>
                                     </VStack>
-                                    <Box color='white' mt={2} mb={5}>
-                                        <Box fontSize={18} fontWeight={500}>Workshop:</Box> <Text ml={6}>Fixbil Damsgaard karosseri</Text>
+                                    <Box mt={2} mb={5}>
+                                        <OrderSummaryBoxHeading>Workshop:</OrderSummaryBoxHeading> <Text ml={6} fontWeight={500}>Fixbil Damsgaard karosseri</Text>
                                     </Box>
                                 </Box>
 

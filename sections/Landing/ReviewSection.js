@@ -1,16 +1,9 @@
-import { Box, Container, Divider, Flex, Image, Text, VStack } from '@chakra-ui/react';
+import { Box, Container } from '@chakra-ui/react';
 import React from 'react';
-import PrimaryButton from '../../components/atoms/PrimaryButton';
-import SectionSubTitle from '../../components/atoms/SectionSubTitle';
 import SectionTitle from '../../components/atoms/SectionTitle';
 import reviewImg from './../../images/beste-flyttebyra-i-bergen.png';
-import { Navigation, Pagination } from 'swiper';
+import { Navigation } from 'swiper';
 import { Swiper, SwiperSlide } from 'swiper/react';
-import elBil from './../../images/el-bil.png';
-import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService';
-import TextBlock from '../../components/atoms/TextBlock';
-import ReviewSliderTitle from '../../components/atoms/ReviewSliderTitle';
-import { StarIcon } from '@heroicons/react/solid';
 import ReviewSlider from '../../components/molecules/LandingPage/ReviewSlider';
 
 const ReviewSection = () => {
@@ -19,7 +12,7 @@ const ReviewSection = () => {
             <Container maxW='container.xl'>
                 <SectionTitle>Product Reviews</SectionTitle>
 
-                <Box maxW='1200px' mx='auto' position='relative' _after={{ content: '""', bg: '#333641', width: '103%', height: '84%', position: 'absolute', top: '50%', right: '0', transform: 'translateY(-50%)', zIndex: 0 }} mt={8}>
+                <Box maxW='94%' mx='auto' position='relative' _after={{ content: '""', bg: '#333641', width: '103%', height: '84%', position: 'absolute', top: '50%', right: '0', transform: 'translateY(-50%)', zIndex: 0 }} mt={8}>
 
                     <Swiper
                         className='reviewSlider'
@@ -56,9 +49,6 @@ const ReviewSection = () => {
                             />
                         </SwiperSlide>
                     </Swiper>
-                </Box>
-                <Box textAlign='center' mt={16}>
-                    <PrimaryButton bg='black'>Show More</PrimaryButton>
                 </Box>
             </Container>
         </Box>

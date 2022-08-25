@@ -25,7 +25,7 @@ const BlogSection = () => {
                     <GridItem>
                         <Grid gap={12}>
                             <GridItem className='singleBlog'>
-                                <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={12}>
+                                <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={8}>
                                     <GridItem className='imgWrapper'>
                                         <Image src={girl?.src} alt='' minH='332px' height='100%' objectFit='cover' />
                                     </GridItem>
@@ -41,7 +41,7 @@ const BlogSection = () => {
                                 </Grid>
                             </GridItem>
                             <GridItem className='singleBlog'>
-                                <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={12}>
+                                <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={8}>
                                     <GridItem className='imgWrapper'>
                                         <Image src={men?.src} alt='' />
                                     </GridItem>

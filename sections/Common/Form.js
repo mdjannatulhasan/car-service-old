@@ -45,7 +45,7 @@ export const Form = ({ api, method, fields, success, button, columns = 1 }) => {
     })
 
     // chakra for handling radio
-    const [value, setValue] = React.useState('1')
+    const [value, setValue] = useState('1')
 
     // formik for handling forms
     const [isLoading, setIsLoading] = useState(false)
@@ -83,7 +83,7 @@ export const Form = ({ api, method, fields, success, button, columns = 1 }) => {
                                     <RadioGroup onChange={setValue} value={value}>
                                         <Stack direction='column' color='sectionText.500'>
                                             {field.radioValues.map((radio, index) =>
-                                                <Radio value={radio.value} key={index}>{radio.label}</Radio>
+                                                <Radio value={radio.value} id={index} key={index}>{radio.label}</Radio>
                                             )}
                                         </Stack>
                                     </RadioGroup>

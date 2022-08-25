@@ -38,7 +38,7 @@ const Tjenester = () => {
                 <title>{serviceName}</title>
             </Head>
             <FrontendHeader />
-            <Box as='section' pt={6} pb={16}>
+            <Box as='section' pt={16} pb={16}>
                 <Container maxW='container.xl'>
                     <Grid templateColumns={{ lg: 'repeat(8, 1fr)' }} gap={10}>
                         <GridItem>
@@ -77,26 +77,6 @@ const Tjenester = () => {
                                         </TextBlock>
                                     </VStack>
                                     <Divider my={10} orientation='horizontal' borderColor='gray.400' />
-                                    <Box>
-                                        <Flex gap={6}>
-                                            <Box>
-                                                <Text color='sectionText.600' fontWeight={700} pb={3}>QTY</Text>
-                                                <HStack maxW='320px' border='1px solid' borderColor='gray.200' borderRadius={6}>
-                                                    <Button {...inc} bgColor='transparent'>+</Button>
-                                                    <Input {...input} border='none' _focusVisible={{ outline: 'none', borderColor: 'transparent' }} _hover={{ outline: 'none', borderColor: 'transparent' }} maxW='50px' />
-                                                    <Button {...dec} bgColor='transparent'>-</Button>
-                                                </HStack>
-                                            </Box>
-                                            <Box>
-                                                <Text color='sectionText.600' fontWeight={700} pb={3}>SIZE</Text>
-                                                <Select placeholder='Select option' borderColor='gray.200' _focusVisible={{ outline: 'none', borderColor: 'gray.200' }}>
-                                                    <option value='option1'>Option 1</option>
-                                                    <option value='option2'>Option 2</option>
-                                                    <option value='option3'>Option 3</option>
-                                                </Select>
-                                            </Box>
-                                        </Flex>
-                                    </Box>
                                     <Grid gap={7} mt={8} templateColumns={{ lg: 'repeat(2,1fr)' }}>
                                         <PrimaryButton>Bestill</PrimaryButton>
                                         <OutlineButton><HeartIcon width='25px' /> Bestill</OutlineButton>

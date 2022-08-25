@@ -5,7 +5,7 @@ import PrimaryButton from '../../components/atoms/PrimaryButton';
 
 const LandingHeroSlide = ({ image, alt, title, text, buttonTitle, buttonUrl }) => {
     return (
-        <Container maxW='container.xl'>
+        <Container maxW='container.xl' mt={16}>
             <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={10} alignItems='center'>
                 <GridItem>
                     <Image src={image} width='100%' alt={alt} />

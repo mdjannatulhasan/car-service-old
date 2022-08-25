@@ -42,12 +42,11 @@
 }
 
 .allServiceSlider .swiper-wrapper {
-    min-height: 550px !important;
+    min-height: 390px !important;
 }
 
 .allServiceSlider .swiper-pagination {
     text-align: start;
-    margin-left: 90px;
 }
 .allServiceSlider .swiper-horizontal>.swiper-pagination-bullets,.allServiceSlider .swiper-pagination-bullets.swiper-pagination-horizontal{
     bottom: 15px;
@@ -60,8 +59,8 @@
 }
 
 .allServiceSlider .swiper-button-prev, .allServiceSlider .swiper-button-next {
-    top: unset;
-    bottom: 0;
+    top: 156px;
+    /* bottom: 0; */
     /* background-color: #ff6600; */
     background-color: #5475E4;
     color: white;
@@ -76,14 +75,11 @@
     font-weight: 700;
 }
 
-.allServiceSlider .swiper-pagination {
-    margin-left: 90px;
-}
-.reviewSlider  .swiper-button-prev, .allServiceSlider .swiper-button-prev{
+.reviewSlider  .swiper-button-prev{
     left: unset;
     right: 100px;
 }
-.reviewSlider .swiper-button-next, .allServiceSlider .swiper-button-next{
+.reviewSlider .swiper-button-next{
     left: unset;
     right: 50px;
 }

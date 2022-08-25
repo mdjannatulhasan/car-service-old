@@ -49,7 +49,7 @@ const Verksteder = () => {
                     <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={10}>
                         <GridItem>
                             <VStack align='flex-start' spacing={5}>
-                                <ReviewSliderTitle>Velkommen til ditt lokale bilverksted i Arna</ReviewSliderTitle>
+                                <ReviewSliderTitle fontSize={38}>Velkommen til ditt lokale bilverksted i Arna</ReviewSliderTitle>
                                 <TextBlock pt='0' pb='0'>
                                     Hos Fixbil Arna ønsker vi deg velkommen til et topp moderne bilverksted på Arna. Våre vennlige ansatte sørger for at du får en god opplevelse og vi legger vekt på kvalitetssikring gjennom alle ledd før bilen blir tilbakelevert. Hver enkelt kunde får personlig oppfølging, og vi går alltid nøye gjennom informasjon om pris og reparasjon før arbeidet utføres, slik at du ikke trenger å vær redd for uforutsette kostnader.
                                 </TextBlock>
