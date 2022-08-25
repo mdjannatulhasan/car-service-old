@@ -7,17 +7,27 @@ import TextBlock from '../../components/atoms/TextBlock';
 import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService';
 import PrimaryButton from '../../components/atoms/PrimaryButton';
 import elBil from './../../images/services/elbil.svg'
-const AllServicesSlider = () => {
+import { useQuery } from "@tanstack/react-query"
+import axios from 'axios';
 
-    const services = [
-        { imageIcon: elBil, Name: 'El-Bil', url: '/tjenester/el-bil' }
-    ]
+const AllServicesSlider = () => {
+    const {
+        isLoading,
+        data,
+        error
+    } = useQuery(["serviceList"], () => {
+        return axios.get("http://localhost:3000/api/services");
+        //return axios.get("https://jsonplaceholder.typicode.com/posts");
+    })
+    if (isLoading) {
+        return "loading";
+    }
+    console.log(data?.data)
     return (
         <Box as='section' py={16} px={{ base: 5, lg: 0 }}>
             <Container maxW='container.xl' pb={8}>
                 <SectionTitle>Alle våre tjenester</SectionTitle>
                 <TextBlock>Les mer eller bestill en av våre tjnester</TextBlock>
-
                 <Box>
                     <Swiper
                         className='allServiceSlider'
@@ -49,61 +59,17 @@ const AllServicesSlider = () => {
                         }}
                     >
 
-                        <SwiperSlide>
-                            <SingleSlideAllService
-                                percent='10%'
-                                imageIcon={elBil}
-                                sliderTitle='Lakkering'
-                                buttonTitle='Les Mer'
-                                price='$15.99'
-                            />
-                        </SwiperSlide>
-                        <SwiperSlide>
-                            <SingleSlideAllService
-                                percent='-15%'
-                                imageIcon={elBil}
-                                sliderTitle='EL Bil'
-                                buttonTitle='Les Mer'
-                                price='$15.99'
-                            />
-                        </SwiperSlide>
-                        <SwiperSlide>
-                            <SingleSlideAllService
-                                percent='NEW'
-                                color='blue.600'
-                                imageIcon={elBil}
-                                sliderTitle='Service'
-                                buttonTitle='Les Mer'
-                            />
-                        </SwiperSlide>
-                        <SwiperSlide>
-                            <SingleSlideAllService
-                                percent='NEW'
-                                color='blue.600'
-                                imageIcon={elBil}
-                                sliderTitle='Bilelektronisk'
-                                buttonTitle='Les Mer'
-                                price='$15.99'
-                            />
-                        </SwiperSlide>
-                        <SwiperSlide>
-                            <SingleSlideAllService
-                                percent='NEW'
-                                color='blue.600'
-                                imageIcon={elBil}
-                                sliderTitle='Reparasjon'
-                                buttonTitle='Les Mer'
-                            />
-                        </SwiperSlide>
-                        <SwiperSlide>
-                            <SingleSlideAllService
-                                percent='NEW'
-                                color='blue.600'
-                                imageIcon={elBil}
-                                sliderTitle='Aircondition'
-                                buttonTitle='Les Mer'
-                            />
-                        </SwiperSlide>
+                        {
+                            isLoading || data?.data.map(service => <SwiperSlide key={service?.id}>
+                                <SingleSlideAllService
+                                    percent='10%'
+                                    imageIcon={service?.imageIcon}
+                                    sliderTitle={service?.name}
+                                    buttonTitle='Les Mer'
+                                    price='$15.99'
+                                />
+                            </SwiperSlide>)
+                        }
                     </Swiper>
                 </Box>
                 <Box mt={10}>

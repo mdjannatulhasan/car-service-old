@@ -1,4 +1,5 @@
 import { ChakraProvider, extendTheme } from '@chakra-ui/react'
+import { QueryClient, QueryClientProvider, useQuery } from '@tanstack/react-query'
 import '../styles/globals.css'
 import 'swiper/css';
 import 'swiper/css/navigation';
@@ -44,10 +45,13 @@ function MyApp({ Component, pageProps }) {
             body: `'DM Sans', sans-serif`,
         },
     })
+    const queryClient = new QueryClient()
     return (
-        <ChakraProvider theme={theme}>
-            <Component {...pageProps} />
-        </ChakraProvider>
+        <QueryClientProvider client={queryClient}>
+            <ChakraProvider theme={theme}>
+                <Component {...pageProps} />
+            </ChakraProvider>
+        </QueryClientProvider>
     )
 }
 
