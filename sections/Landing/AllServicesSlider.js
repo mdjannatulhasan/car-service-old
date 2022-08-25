@@ -20,7 +20,7 @@ const AllServicesSlider = () => {
                         className='allServiceSlider'
                         modules={[Pagination, Navigation]}
                         spaceBetween={30}
-                        slidesPerView={5}
+                        slidesPerView={4}
                         speed={800}
                         navigation={true}
                         pagination={{
@@ -43,7 +43,7 @@ const AllServicesSlider = () => {
                                 slidesOffsetBefore: 0
                             },
                             980: {
-                                slidesPerView: 5,
+                                slidesPerView: 4,
                                 spaceBetween: 40,
                                 slidesOffsetBefore: 90
                             },
