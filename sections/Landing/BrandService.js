@@ -8,7 +8,7 @@ import brandServiceImg from './../../images/brandServiceImg.jpeg'
 const BrandService = () => {
     return (
         <Box as='section' px={{ base: 5, lg: 0 }}>
-            <Container maxW='container.2xl' px={0}>
+            <Container maxW='container.xl' px={0}>
                 <Grid templateColumns={{ lg: 'repeat(12,1fr)' }} gap={10} alignItems='center'>
                     <GridItem colSpan={5} pl={{ lg: '90px' }}>
                         <SectionSubTitle>Service på alle merker</SectionSubTitle>

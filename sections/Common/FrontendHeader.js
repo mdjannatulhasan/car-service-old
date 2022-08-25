@@ -5,7 +5,7 @@ import fixbilLogo from './../../images/logo.png'
 
 const FrontendHeader = () => {
     return (
-        <Container maxW='container.2xl' borderBottom='1px solid' borderBottomColor='blackAlpha.200'>
+        <Container maxW='container.xl' borderBottom='1px solid' borderBottomColor='blackAlpha.200'>
             <HStack spacing={6} as='header' py={3}>
                 <Menu>
                     <MenuButton><MenuAlt1Icon width={30} /></MenuButton>

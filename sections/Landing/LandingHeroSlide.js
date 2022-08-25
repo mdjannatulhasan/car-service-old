@@ -1,11 +1,11 @@
-import { Grid, GridItem, Image, Text } from '@chakra-ui/react';
+import { Container, Grid, GridItem, Image, Text } from '@chakra-ui/react';
 import React from 'react';
 import HeroTitle from '../../components/atoms/HeroTitle';
 import PrimaryButton from '../../components/atoms/PrimaryButton';
 
 const LandingHeroSlide = ({ image, alt, title, text, buttonTitle, buttonUrl }) => {
     return (
-        <>
+        <Container maxW='container.xl'>
             <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={10} alignItems='center'>
                 <GridItem>
                     <Image src={image} width='100%' alt={alt} />
@@ -20,7 +20,7 @@ const LandingHeroSlide = ({ image, alt, title, text, buttonTitle, buttonUrl }) =
                     <PrimaryButton url={buttonUrl}>{buttonTitle}</PrimaryButton>
                 </GridItem>
             </Grid>
-        </>
+        </Container>
     );
 };
 

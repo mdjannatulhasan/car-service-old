@@ -35,6 +35,7 @@ function MyApp({ Component, pageProps }) {
         colors,
         sizes: {
             container: {
+                xl: '1168px',
                 '2xl': '1450px',
             }
         },
