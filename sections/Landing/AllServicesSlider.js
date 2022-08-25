@@ -16,7 +16,7 @@ const AllServicesSlider = () => {
         data,
         error
     } = useQuery(["serviceList"], () => {
-        return axios.get("http://localhost:3000/api/services");
+        return axios.get("/api/services");
         //return axios.get("https://jsonplaceholder.typicode.com/posts");
     })
     if (isLoading) {
