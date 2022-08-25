@@ -10,7 +10,7 @@ const LandingHeroSlide = ({ image, alt, title, text, buttonTitle, buttonUrl }) =
                 <GridItem>
                     <Image src={image} width='100%' alt={alt} />
                 </GridItem>
-                <GridItem pr={{ lg: '70px' }} pb={{ base: '20px', lg: '0' }}>
+                <GridItem pb={{ base: '20px', lg: '0' }}>
                     <HeroTitle>
                         {title}
                     </HeroTitle>
