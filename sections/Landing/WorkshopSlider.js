@@ -45,6 +45,7 @@ const WorkshopSlider = ({ secTitle, pt, pb }) => {
                         <SingleWorkshopSlider
                             svg={service?.imageIcon}
                             sliderItemTitle={service?.name}
+                            slug={service?.slug}
                             sliderItemText='134 Products'
                             path='../'
                         />
