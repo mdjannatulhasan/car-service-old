@@ -40,27 +40,8 @@ const Tjenester = () => {
             <Box as='section' pt={16} pb={16}>
                 <Container maxW='container.xl'>
                     <Grid templateColumns={{ lg: 'repeat(8, 1fr)' }} gap={10}>
-                        <GridItem colSpan={1}>
+                        {/* <GridItem colSpan={1}>
                             <Heading fontSize={24} fontWeight={600} mb={7}>Tjenester</Heading>
-                            {/* <Swiper
-                                // direction={"vertical"}
-                                pagination={{
-                                    clickable: true,
-                                }}
-                                slidesPerView={3}
-                                modules={[Pagination]}
-                                className="mySwiper22"
-                            >
-                                <SwiperSlide>Slide 1</SwiperSlide>
-                                <SwiperSlide>Slide 2</SwiperSlide>
-                                <SwiperSlide>Slide 3</SwiperSlide>
-                                <SwiperSlide>Slide 4</SwiperSlide>
-                                <SwiperSlide>Slide 5</SwiperSlide>
-                                <SwiperSlide>Slide 6</SwiperSlide>
-                                <SwiperSlide>Slide 7</SwiperSlide>
-                                <SwiperSlide>Slide 8</SwiperSlide>
-                                <SwiperSlide>Slide 9</SwiperSlide>
-                            </Swiper> */}
                             <Flex direction={{ base: 'row', lg: 'column' }}>
                                 {data?.data.map(singleService =>
                                     <Link key={singleService?.id} href='' mb={5} _hover={{ color: 'brand.600' }}>
@@ -71,15 +52,15 @@ const Tjenester = () => {
                                     </Link>
                                 )}
                             </Flex>
-                        </GridItem>
-                        <GridItem colSpan={{ lg: 7 }}>
-                            <Grid templateColumns={{ lg: 'repeat(6, 1fr)' }} gap={10}>
-                                <GridItem colSpan={{ lg: 6 }}>
+                        </GridItem> */}
+                        <GridItem colSpan={{ lg: 8 }}>
+                            <Grid templateColumns={{ lg: 'repeat(8, 1fr)' }} gap={10}>
+                                <GridItem colSpan={{ lg: 8 }}>
                                     <Box mb={5}>
                                         <Text color='sectionText.500'><Link href='/'>Hjem</Link> / <Link href='/tjenester'>Tjenester</Link> / {service?.name}</Text>
                                         <HeroTitle>{service?.name}</HeroTitle>
                                     </Box>
-                                    <Image alt='' src={tesla?.src} width='100%' maxH={{ lg: '400px' }} objectFit='cover'></Image>
+                                    <Image alt='' src={tesla?.src} width='100%' maxH={{ lg: '500px' }} objectFit='cover'></Image>
                                     <Flex mt={3} gap={2} align='center'>
                                         <Text color='sectionText.600' fontWeight={700}>SHARE</Text>
                                         <i className='fa fa-facebook'></i>
@@ -87,7 +68,7 @@ const Tjenester = () => {
                                         <i className='fa fa-youtube'></i>
                                     </Flex>
                                 </GridItem>
-                                <GridItem colSpan={{ lg: 6 }}>
+                                <GridItem colSpan={{ lg: 8 }}>
                                     <VStack align='flex-start' spacing={5}>
                                         <TextBlock pt='0' pb='0'>
                                             Service består av jevnlig vedlikehold og undersøkelse av bilen for å sørge for optimal ytelse og trafikksikkerhet. Dette blir gjort i samsvar med bilens servicehefte med kontrollpunkter som er spesifikke for bilmerket og modell.
@@ -103,24 +84,6 @@ const Tjenester = () => {
                                         <OutlineButton><HeartIcon width='25px' /> Bestill</OutlineButton>
                                     </Grid>
                                     <TjenesterIconAndName></TjenesterIconAndName>
-                                    <Accordion allowMultiple mt={9}>
-                                        <FAQSingleItemUnderLined
-                                            query='Sed eget accumsan ipsum. Praesent dignissim?'
-                                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
-                                        />
-                                        <FAQSingleItemUnderLined
-                                            query='After curabitur eu laoreet libero eget en vel odio?'
-                                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
-                                        />
-                                        <FAQSingleItemUnderLined
-                                            query='A eget euismod dignissim, felis tortor mollis eros, non ultricies turpis eget leo?'
-                                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
-                                        />
-                                        <FAQSingleItemUnderLined
-                                            query='Curabitur elementum eu metus ut consequat?'
-                                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
-                                        />
-                                    </Accordion>
                                 </GridItem>
                             </Grid>
                         </GridItem>
@@ -128,6 +91,28 @@ const Tjenester = () => {
                 </Container>
             </Box>
             <LoanSection pt={16} />
+            <Box as='section'>
+                <Container maxW='container.xl'>
+                    <Accordion allowMultiple mt={9}>
+                        <FAQSingleItemUnderLined
+                            query='Sed eget accumsan ipsum. Praesent dignissim?'
+                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
+                        />
+                        <FAQSingleItemUnderLined
+                            query='After curabitur eu laoreet libero eget en vel odio?'
+                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
+                        />
+                        <FAQSingleItemUnderLined
+                            query='A eget euismod dignissim, felis tortor mollis eros, non ultricies turpis eget leo?'
+                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
+                        />
+                        <FAQSingleItemUnderLined
+                            query='Curabitur elementum eu metus ut consequat?'
+                            answer='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam euismod orci sed tristique placerat. Fusce in ligula urna. Fusce eget nunc et libero accumsan rutrum quis nec lectus. Quisque luctus sem nibh, quis ornare neque consectetur varius. Maecenas rhoncus consectetur rutrum.'
+                        />
+                    </Accordion>
+                </Container>
+            </Box>
             <FrontendFooter />
 
             <Script src='https://kit.fontawesome.com/5cbfd0d562.js' />
