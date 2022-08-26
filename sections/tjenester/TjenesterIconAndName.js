@@ -1,4 +1,4 @@
-import { Box, Container, Image, Text } from '@chakra-ui/react';
+import { Box, Container, Image, Link, Text } from '@chakra-ui/react';
 import React from 'react';
 import { Navigation, Pagination } from 'swiper';
 import { Swiper, SwiperSlide } from 'swiper/react';
@@ -45,8 +45,8 @@ const TjenesterIconAndName = ({ path }) => {
                         {
                             data?.data.map(service =>
                                 <SwiperSlide key={service?.id}>
-                                    <Image src={`../${service?.imageIcon}`} alt=''></Image>
-                                    <Text>{service?.name}</Text>
+                                    <Link href={`${service?.slug}`} _hover={{ color: 'brand.500' }}><Image src={`../${service?.imageIcon}`} alt=''></Image>
+                                        <Text>{service?.name}</Text></Link>
                                 </SwiperSlide>)
                         }
                     </Swiper>

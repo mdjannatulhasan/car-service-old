@@ -34,7 +34,7 @@ const Tjenester = () => {
         <>
             <Head>
                 <link rel="shortcut icon" href='./../favicon.svg' />
-                <title>Fixbil - {service?.name}</title>
+                <title>{service?.name}</title>
             </Head>
             <FrontendHeader />
             <Box as='section' pt={16} pb={16}>
