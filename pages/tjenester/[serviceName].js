@@ -21,6 +21,8 @@ import 'swiper/css/navigation';
 import 'swiper/css/pagination';
 import 'swiper/css/scrollbar';
 import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService'
+import AllServicesSlider from '../../sections/Landing/AllServicesSlider'
+import TjenesterIconAndName from '../../sections/tjenester/tjenesterIconAndName'
 
 const Tjenester = () => {
     const router = useRouter()
@@ -87,7 +89,6 @@ const Tjenester = () => {
                                 </GridItem>
                                 <GridItem colSpan={{ lg: 6 }}>
                                     <VStack align='flex-start' spacing={5}>
-
                                         <TextBlock pt='0' pb='0'>
                                             Service består av jevnlig vedlikehold og undersøkelse av bilen for å sørge for optimal ytelse og trafikksikkerhet. Dette blir gjort i samsvar med bilens servicehefte med kontrollpunkter som er spesifikke for bilmerket og modell.
 
@@ -101,6 +102,7 @@ const Tjenester = () => {
                                         <PrimaryButton>Bestill</PrimaryButton>
                                         <OutlineButton><HeartIcon width='25px' /> Bestill</OutlineButton>
                                     </Grid>
+                                    <TjenesterIconAndName></TjenesterIconAndName>
                                     <Accordion allowMultiple mt={9}>
                                         <FAQSingleItemUnderLined
                                             query='Sed eget accumsan ipsum. Praesent dignissim?'

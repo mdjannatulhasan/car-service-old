@@ -1,0 +1,59 @@
+import { Box, Container, Image, Text } from '@chakra-ui/react';
+import React from 'react';
+import { Navigation, Pagination } from 'swiper';
+import { Swiper, SwiperSlide } from 'swiper/react';
+import SectionTitle from '../../components/atoms/SectionTitle';
+import TextBlock from '../../components/atoms/TextBlock';
+import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService';
+import PrimaryButton from '../../components/atoms/PrimaryButton';
+import GetServices from '../../hooks/GetServices';
+
+const TjenesterIconAndName = ({ path }) => {
+    const { data, isLoading } = GetServices();
+    return (
+        <Box as='section' pt={16} px={{ base: 5, lg: 0 }}>
+            <Container maxW='container.xl' pb={8}>
+                <SectionTitle>Alle våre tjenester</SectionTitle>
+                <TextBlock>Les mer eller bestill en av våre tjnester</TextBlock>
+                <Box>
+                    <Swiper
+                        className='iconAndName'
+                        modules={[Pagination, Navigation]}
+                        spaceBetween={30}
+                        slidesPerView={4}
+                        speed={800}
+                        navigation={true}
+                        breakpoints={{
+                            0: {
+                                slidesPerView: 1,
+                                spaceBetween: 20,
+                            },
+                            420: {
+                                slidesPerView: 2,
+                                spaceBetween: 20,
+                            },
+                            780: {
+                                slidesPerView: 3,
+                                spaceBetween: 30,
+                            },
+                            980: {
+                                slidesPerView: 4,
+                                spaceBetween: 40,
+                            },
+                        }}
+                    >
+                        {
+                            data?.data.map(service =>
+                                <SwiperSlide key={service?.id}>
+                                    <Image src={`../${service?.imageIcon}`} alt=''></Image>
+                                    <Text>{service?.name}</Text>
+                                </SwiperSlide>)
+                        }
+                    </Swiper>
+                </Box>
+            </Container>
+        </Box>
+    );
+};
+
+export default TjenesterIconAndName;

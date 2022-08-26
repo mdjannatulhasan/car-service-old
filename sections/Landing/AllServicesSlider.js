@@ -8,7 +8,7 @@ import SingleSlideAllService from '../../components/molecules/LandingPage/Single
 import PrimaryButton from '../../components/atoms/PrimaryButton';
 import GetServices from '../../hooks/GetServices';
 
-const AllServicesSlider = () => {
+const AllServicesSlider = ({ path }) => {
     const { data, isLoading } = GetServices();
     return (
         <Box as='section' py={16} px={{ base: 5, lg: 0 }}>
@@ -55,6 +55,7 @@ const AllServicesSlider = () => {
                                     buttonTitle='Les Mer'
                                     price='$15.99'
                                     url={`/tjenester/${service?.slug}`}
+                                    path={path}
                                 />
                             </SwiperSlide>)
                         }
