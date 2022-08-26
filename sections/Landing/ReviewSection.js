@@ -12,7 +12,7 @@ const ReviewSection = () => {
             <Container maxW='container.xl'>
                 <SectionTitle>Product Reviews</SectionTitle>
 
-                <Box maxW='94%' mx='auto' position='relative' _after={{ content: '""', bg: '#333641', width: '103%', height: '84%', position: 'absolute', top: '50%', right: '0', transform: 'translateY(-50%)', zIndex: 0 }} mt={8}>
+                <Box maxW='94%' mx='auto' position='relative' _after={{ content: '""', bg: '#333641', width: '103%', height: '84%', position: 'absolute', top: '50%', right: '0', transform: 'translateY(-50%)', zIndex: 0 }} mt={8} boxShadow='0 4px 46px 6px rgba(0,0,0,.1)'>
 
                     <Swiper
                         className='reviewSlider'
