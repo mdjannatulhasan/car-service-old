@@ -8,7 +8,7 @@ import ReviewSlider from '../../components/molecules/LandingPage/ReviewSlider';
 
 const ReviewSection = () => {
     return (
-        <Box bg='brand.200' py={16}>
+        <Box py={16}>
             <Container maxW='container.xl'>
                 <SectionTitle>Product Reviews</SectionTitle>
 

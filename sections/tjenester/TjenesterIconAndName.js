@@ -4,8 +4,6 @@ import { Navigation, Pagination } from 'swiper';
 import { Swiper, SwiperSlide } from 'swiper/react';
 import SectionTitle from '../../components/atoms/SectionTitle';
 import TextBlock from '../../components/atoms/TextBlock';
-import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService';
-import PrimaryButton from '../../components/atoms/PrimaryButton';
 import GetServices from '../../hooks/GetServices';
 
 const TjenesterIconAndName = ({ path }) => {
