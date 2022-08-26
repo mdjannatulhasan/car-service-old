@@ -7,7 +7,7 @@ import men from './../../images/placeholder-men.png'
 import PrimaryButton from '../../components/atoms/PrimaryButton';
 const BlogSection = () => {
     return (
-        <Box bg='brand.200' py={12}>
+        <Box bg='brand.200' py={16}>
             <Container maxW='container.xl'>
                 <SectionTitle>Latest Blog</SectionTitle>
                 <Grid templateColumns={{ lg: 'repeat(2, 1fr)' }} gap={16} mt={14}>
