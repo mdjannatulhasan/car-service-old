@@ -37,9 +37,6 @@
     align-items: flex-end;
 }
 
-.newSlider1 .swiper-slide {
-    max-width: 350px !important;
-}
 
 .allServiceSlider .swiper-wrapper {
     min-height: 390px !important;
@@ -99,6 +96,7 @@
     border-color: #f59460;
 }
 
+
 @media only screen and (max-width: 767px){
     .allServiceSlider .swiper-pagination .swiper-pagination-bullet {
         width: 5%;
@@ -120,4 +118,7 @@
         left: unset;
         right: 0px;
     }
+}
+.newSlider1.swiper, .newSlider1 .swiper-wrapper{
+    overflow: visible !important;
 }

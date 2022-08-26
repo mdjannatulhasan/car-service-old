@@ -6,23 +6,10 @@ import SectionTitle from '../../components/atoms/SectionTitle';
 import TextBlock from '../../components/atoms/TextBlock';
 import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService';
 import PrimaryButton from '../../components/atoms/PrimaryButton';
-import elBil from './../../images/services/elbil.svg'
-import { useQuery } from "@tanstack/react-query"
-import axios from 'axios';
+import GetServices from '../../hooks/GetServices';
 
 const AllServicesSlider = () => {
-    const {
-        isLoading,
-        data,
-        error
-    } = useQuery(["serviceList"], () => {
-        return axios.get("/api/services");
-        //return axios.get("https://jsonplaceholder.typicode.com/posts");
-    })
-    if (isLoading) {
-        return "loading";
-    }
-    console.log(data?.data)
+    const { data, isLoading } = GetServices();
     return (
         <Box as='section' py={16} px={{ base: 5, lg: 0 }}>
             <Container maxW='container.xl' pb={8}>
@@ -67,6 +54,7 @@ const AllServicesSlider = () => {
                                     sliderTitle={service?.name}
                                     buttonTitle='Les Mer'
                                     price='$15.99'
+                                    url={`/tjenester/${service?.slug}`}
                                 />
                             </SwiperSlide>)
                         }
