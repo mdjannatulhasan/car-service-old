@@ -22,7 +22,7 @@ import 'swiper/css/pagination';
 import 'swiper/css/scrollbar';
 import SingleSlideAllService from '../../components/molecules/LandingPage/SingleSlideAllService'
 import AllServicesSlider from '../../sections/Landing/AllServicesSlider'
-import TjenesterIconAndName from '../../sections/tjenester/tjenesterIconAndName'
+import TjenesterIconAndName from '../../sections/tjenester/TjenesterIconAndName'
 
 const Tjenester = () => {
     const router = useRouter()
