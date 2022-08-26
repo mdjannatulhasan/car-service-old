@@ -56,8 +56,8 @@ const Tjenester = () => {
                         <GridItem colSpan={{ lg: 8 }}>
                             <Grid templateColumns={{ lg: 'repeat(8, 1fr)' }} gap={10}>
                                 <GridItem colSpan={{ lg: 8 }}>
-                                    <Box mb={5}>
-                                        <Text color='sectionText.500'><Link href='/'>Hjem</Link> / <Link href='/tjenester'>Tjenester</Link> / {service?.name}</Text>
+                                    <Box mb={8}>
+                                        <Text color='sectionText.500' pb={2}><Link href='/'>Hjem</Link> / <Link href='/tjenester'>Tjenester</Link> / {service?.name}</Text>
                                         <HeroTitle>{service?.name}</HeroTitle>
                                     </Box>
                                     <Image alt='' src={tesla?.src} width='100%' maxH={{ lg: '500px' }} objectFit='cover'></Image>
@@ -91,7 +91,7 @@ const Tjenester = () => {
                 </Container>
             </Box>
             <LoanSection pt={16} />
-            <Box as='section'>
+            <Box as='section' pb={16}>
                 <Container maxW='container.xl'>
                     <Accordion allowMultiple mt={9}>
                         <FAQSingleItemUnderLined
