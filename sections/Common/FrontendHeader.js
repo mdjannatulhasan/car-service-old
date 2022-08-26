@@ -10,11 +10,18 @@ const FrontendHeader = () => {
                 <Menu>
                     <MenuButton><MenuAlt1Icon width={30} /></MenuButton>
                     <MenuList position='relative' zIndex={100}>
-                        <MenuItem>Download</MenuItem>
-                        <MenuItem>Create a Copy</MenuItem>
-                        <MenuItem>Mark as Draft</MenuItem>
-                        <MenuItem>Delete</MenuItem>
-                        <MenuItem>Attend a Workshop</MenuItem>
+                        <MenuItem>
+                            <Link display='block' w='100%' href='/cart' _hover={{ textDecoration: 'none' }}>Cart</Link>
+                        </MenuItem>
+                        <MenuItem>
+                            <Link display='block' w='100%' href='/checkout' _hover={{ textDecoration: 'none' }}>Checkout</Link>
+                        </MenuItem>
+                        <MenuItem>
+                            <Link display='block' w='100%' href='/verksteder/fixbil-arna' _hover={{ textDecoration: 'none' }}>Fixbil Arna</Link>
+                        </MenuItem>
+                        <MenuItem>
+                            <Link display='block' w='100%' href='/tjenester/aircondition' _hover={{ textDecoration: 'none' }}>Air Condition</Link>
+                        </MenuItem>
                     </MenuList>
                 </Menu>
                 <Link href='/'><Image src={fixbilLogo?.src} alt='Fixbil Logo'></Image></Link>

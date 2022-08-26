@@ -16,7 +16,7 @@ const WorkshopSlider = ({ secTitle, pt, pb }) => {
     return (
         <Box as='section' bg='#FDF1E9' pt={pt || 16} pb={pb || 10}>
             <Container maxW='container.xl'>
-                {secTitle && <Box pl={{ lg: '90px' }}>
+                {secTitle && <Box mb={9}>
                     <SectionTitle>{secTitle}</SectionTitle>
                 </Box>}
                 <Swiper
@@ -46,6 +46,7 @@ const WorkshopSlider = ({ secTitle, pt, pb }) => {
                             svg={service?.imageIcon}
                             sliderItemTitle={service?.name}
                             sliderItemText='134 Products'
+                            path='../'
                         />
                     </SwiperSlide>)}
                 </Swiper>
